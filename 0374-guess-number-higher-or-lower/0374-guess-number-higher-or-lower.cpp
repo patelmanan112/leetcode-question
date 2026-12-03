@@ -22,9 +22,9 @@ public:
             left = mid + 1;
         }
         else if(check == -1){
-            right = right - 1;
+            right = mid - 1;
         }
-        
+
       }
         return 0;
     }

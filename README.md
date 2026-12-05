@@ -233,6 +233,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/patelmanan112/leetcode-question/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3227-vowels-game-in-a-string](https://github.com/patelmanan112/leetcode-question/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/patelmanan112/leetcode-question/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/patelmanan112/leetcode-question/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/patelmanan112/leetcode-question/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/patelmanan112/leetcode-question/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Sorting
@@ -379,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2000-reverse-prefix-of-word](https://github.com/patelmanan112/leetcode-question/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/patelmanan112/leetcode-question/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/patelmanan112/leetcode-question/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/patelmanan112/leetcode-question/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -401,6 +403,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/patelmanan112/leetcode-question/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/patelmanan112/leetcode-question/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/patelmanan112/leetcode-question/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/patelmanan112/leetcode-question/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/patelmanan112/leetcode-question/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/patelmanan112/leetcode-question/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Number Theory

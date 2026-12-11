@@ -624,6 +624,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0098-validate-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/patelmanan112/leetcode-question/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -636,15 +637,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0098-validate-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/patelmanan112/leetcode-question/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0098-validate-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0098-validate-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/patelmanan112/leetcode-question/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0701-insert-into-a-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Breadth-First Search

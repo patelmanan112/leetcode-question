@@ -644,6 +644,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0098-validate-binary-search-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0100-same-tree/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/patelmanan112/leetcode-question/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/patelmanan112/leetcode-question/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -676,4 +677,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0100-same-tree](https://github.com/patelmanan112/leetcode-question/tree/main/0100-same-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/patelmanan112/leetcode-question/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/patelmanan112/leetcode-question/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/patelmanan112/leetcode-question/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/patelmanan112/leetcode-question/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 <!---LeetCode Topics End-->
